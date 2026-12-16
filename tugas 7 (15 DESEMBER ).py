@@ -1,0 +1,17 @@
+listKota = [
+    'Jakarta', 'Surabaya', 'Depok', 'Bekasi', 'Solo',
+    'Jogjakarta', 'Semarang', 'Makasar',
+]
+
+kotaYangDicari = input('Ketik nama kota yang kamu cari: ')
+
+for i, kota in enumerate(listKota):
+
+    if kota.lower() == kotaYangDicari.lower():
+        print('Kota yang anda cari berada pada indeks', i)
+        break
+    else:
+        print('Maaf, kota yang anda cari tidak ada')
+
+    
+
